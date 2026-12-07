@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Genome-wide interaction study of diet quality on BMI: analysis code"
+authors:
+  - family-names: Han
+    given-names: Hannah Yang
+    affiliation: "School of Human Nutrition, McGill University"
+  - family-names: Brassard
+    given-names: Didier
+    affiliation: "School of Human Nutrition, McGill University"
+  - family-names: Pokhvisneva
+    given-names: Irina
+    affiliation: "Ludmer Centre for Neuroinformatics and Mental Health, McGill University"
+  - family-names: Silveira
+    given-names: Patrícia P.
+    affiliation: "Ludmer Centre for Neuroinformatics and Mental Health, McGill University"
+  - family-names: Nielsen
+    given-names: Daiva E.
+    affiliation: "School of Human Nutrition, McGill University"
+license: MIT
+repository-code: "https://github.com/Hannah430/GWIS-diet-quality-BMI"
+preferred-citation:
+  type: article
+  title: "A genome-wide interaction study of diet quality on body mass index reflects potential for diet-sensitive genetic loci"
+  journal: "The Journal of Nutrition"
+  status: submitted
+  authors:
+    - family-names: Han
+      given-names: Hannah Yang
+    - family-names: Brassard
+      given-names: Didier
+    - family-names: Pokhvisneva
+      given-names: Irina
+    - family-names: Silveira
+      given-names: Patrícia P.
+    - family-names: Nielsen
+      given-names: Daiva E.
