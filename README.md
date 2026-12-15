@@ -2,7 +2,7 @@
 
 Analysis code for:
 
-> Han HY, Brassard D, Pokhvisneva I, Silveira PP, Nielsen DE. *A genome-wide interaction study of diet quality on body mass index reflects potential for diet-sensitive genetic loci.* The Journal of Nutrition (under review).
+> Han HY, Brassard D, Pokhvisneva I, Silveira PP, Nielsen DE. *A genome-wide interaction study of diet quality on body mass index reflects potential for diet-sensitive genetic loci.* (under review).
 
 The study tests interactions between genetic variants and diet quality (Alternative Healthy Eating Index, AHEI-2010) on body mass index (BMI) in UK Biobank. It then builds interaction-based polygenic risk scores (iPRS) and tests them in a holdout validation sample.
 
